@@ -1,0 +1,14 @@
+# Environment and secrets
+**/.env
+**/.env.*
+
+# Node dependencies and build output
+**/node_modules/
+**/dist/
+**/.vite/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
